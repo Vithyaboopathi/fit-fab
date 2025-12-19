@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fit & Fab</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-sm bg-light navbar-light w-100">
+        <div
+          class="container-fluid d-flex justify-content-between align-items-center"
+        >
+          <!-- Logo -->
+          <a class="navbar-brand" href="#">
+            <img
+              src="./images/logo.jpg"
+              alt="Logo"
+              width="40"
+              class="rounded-pill"
+            />
+          </a>
+
+          <!-- Toggler -->
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#collapsibleNavbar"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <!-- Collapsible Content -->
+          <div
+            class="collapse navbar-collapse justify-content-between w-100"
+            id="collapsibleNavbar"
+          >
+            <!-- Nav Links -->
+            <ul class="navbar-nav mx-auto gap-3">
+              <li class="nav-item">
+                <a class="nav-link" href="./index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./programs.html">Programs</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./tracking.html">Tracking</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./subscriptions.html"
+                  >Subscriptions</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./blogs.html">Blogs</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./contact.html">Contact Us</a>
+              </li>
+            </ul>
+
+            <!-- Search -->
+            <form class="d-flex me-4 align-items-center search-box">
+              <input
+                class="form-control me-2"
+                type="search"
+                placeholder="Search"
+              />
+              <button class="btn btn-primary" id="searchBtn" type="button">
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+            </form>
+
+            <!-- Icons -->
+            <div class="d-flex gap-3">
+              <i class="fa-solid fa-user"></i>
+              <i class="fa-solid fa-heart"></i>
+              <i class="fa-solid fa-bell"></i>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <div
+        id="home-hero"
+        class="container-fluid d-flex justify-content-center align-items-center flex-column mb-4"
+      >
+        <h1>Transform Your Body</h1>
+        <h2>Lead Your Life</h2>
+        <div class="d-flex justify-content-center align-items-center m-4">
+          <button class="btn btn-danger m-4">Start Journey</button>
+          <button class="btn btn-danger ms-4">Enquiry --></button>
+          <div
+            class="container-fluid d-flex justify-content-between align-items-center user-container"
+          >
+            <a class="navbar-brand hero-users" href="#">
+              <img
+                src="./images/logo.jpg"
+                alt="Logo"
+                width="40"
+                class="rounded-pill"
+              />
+            </a>
+            <a class="navbar-brand hero-users" href="#">
+              <img
+                src="./images/logo.jpg"
+                alt="Logo"
+                width="40"
+                class="rounded-pill"
+              />
+            </a>
+            <a class="navbar-brand hero-users" href="#">
+              <img
+                src="./images/logo.jpg"
+                alt="Logo"
+                width="40"
+                class="rounded-pill"
+              />
+            </a>
+            <a class="navbar-brand hero-users" href="#">
+              <img
+                src="./images/logo.jpg"
+                alt="Logo"
+                width="40"
+                class="rounded-pill"
+              />
+            </a>
+            <a class="navbar-brand hero-users" href="#">
+              <button class="btn btn-danger rounded-pill">
+                <i class="fa-solid fa-plus"></i>
+              </button>
+            </a>
+          </div>
+          <div class="d-flex flex-column hero-rating">
+            <p>4.9k+ Ratings</p>
+
+            <p>Trusted By 50k Customers</p>
+          </div>
+        </div>
+        <p>
+          A personalized fitness journey designed to help you build strength
+          burn fat and boost confidence — with expert trainers proven programs
+          and real results.
+        </p>
+      </div>
+      <div
+        class="container-fluid d-flex flex-column justify-content-center align-items-center me-4 home-choose"
+      >
+        <h2>Why Choose Us</h2>
+        <div
+          class="container d-flex flex-wrap justify-content-between align-items-center"
+        >
+          <div
+            class="card m-4 p-2 shadow-lg"
+            style="width: 250px; height: 250px"
+          >
+            <img
+              class="card-img-top"
+              src="./images/choose1.jpg"
+              alt="Card image"
+              style="height: 80%"
+            />
+            <div class="card-body text-center">
+              <p class="card-title">Expert Trainers</p>
+            </div>
+          </div>
+          <div
+            class="card m-4 p-2 shadow-lg"
+            style="width: 250px; height: 250px"
+          >
+            <img
+              class="card-img-top"
+              src="./images/choose2.jpg"
+              alt="Card image"
+              style="height: 80%"
+            />
+            <div class="card-body">
+              <p class="card-title text-center">Flexible Options</p>
+            </div>
+          </div>
+          <div
+            class="card m-4 p-2 shadow-lg"
+            style="width: 250px; height: 250px"
+          >
+            <img
+              class="card-img-top"
+              src="./images/choose3.jpg"
+              alt="Card image"
+              style="height: 80%"
+            />
+            <div class="card-body">
+              <p class="card-title text-center">Cutting-Edge Tracking</p>
+            </div>
+          </div>
+          <div
+            class="card m-4 p-2 shadow-lg"
+            style="width: 250px; height: 250px"
+          >
+            <img
+              class="card-img-top"
+              src="./images/choose4.jpg"
+              alt="Card image"
+              style="height: 80%"
+            />
+            <div class="card-body">
+              <p class="card-title text-center">Community Support</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container-fluid d-flex mb-4" style="height: auto">
+        <div class="container-fluid">
+          <img src="./images/about.jpg" alt="" />
+        </div>
+        <div
+          class="container-fluid d-flex justify-content-center align-items-center flex-column gap-4"
+        >
+          <h2>About Us</h2>
+          <p>
+            we’re passionate about helping you become the strongest version of
+            yourself With certified trainers science-backed programs and a
+            community that motivates you every step of the way we make fitness
+            simple accessible and effective — for everyone.
+          </p>
+        </div>
+      </div>
+      <div
+        class="container-fluid d-flex flex-column justify-content-center mb-4 align-items-center me-4 home-programs"
+      >
+        <h2>Popular Programs</h2>
+        <div
+          class="container d-flex flex-wrap justify-content-between align-items-center"
+        >
+          <div
+            class="card m-4 p-2 shadow-lg text-center"
+            style="width: 250px; height: 500px"
+          >
+            <div class="card-header">
+              <div class="d-flex justify-content-between">
+                <p>Yoga For Beginners</p>
+                <button class="btn btn-danger">
+                  <i class="fa-regular fa-heart"></i>
+                </button>
+              </div>
+              <p>6 weeks</p>
+            </div>
+            <img
+              class="card-img-top"
+              src="./images/program1.jpg"
+              alt="Card image"
+              style="height: 70%"
+            />
+            <div class="card-body text-center">
+              <p class="card-title">Improve Flexibility</p>
+              <p class="text-danger">Trainer: Thompson</p>
+              <p class="text-danger">Rupees:2500/Month</p>
+            </div>
+          </div>
+          <div
+            class="card m-4 p-2 shadow-lg"
+            style="width: 250px; height: 500px"
+          >
+            <div class="card-header text-center">
+              <div class="d-flex justify-content-between">
+                <p>HIIT & cross Fit</p>
+                <button class="btn btn-danger">
+                  <i class="fa-regular fa-heart"></i>
+                </button>
+              </div>
+              <p>6 weeks</p>
+            </div>
+            <img
+              class="card-img-top"
+              src="./images/program2.jpg"
+              alt="Card image"
+              style="height: 50%"
+            />
+            <div class="card-body text-center">
+              <p class="card-title">Improve Flexibility</p>
+              <p class="text-danger">Trainer: Thompson</p>
+              <p class="text-danger">Rupees:2500/Month</p>
+            </div>
+          </div>
+          <div
+            class="card m-4 p-2 shadow-lg"
+            style="width: 250px; height: 500px"
+          >
+            <div class="card-header text-center">
+              <div class="d-flex justify-content-between">
+                <p>Nutrition For Beginners</p>
+                <button class="btn btn-danger">
+                  <i class="fa-regular fa-heart"></i>
+                </button>
+              </div>
+              <p>6 weeks</p>
+            </div>
+            <img
+              class="card-img-top"
+              src="./images/program3.jpg"
+              alt="Card image"
+              style="height: 70%"
+            />
+            <div class="card-body text-center">
+              <p class="card-title">Improve Flexibility</p>
+              <p class="text-danger">Trainer: Thompson</p>
+              <p class="text-danger">Rupees:2500/Month</p>
+            </div>
+          </div>
+          <div
+            class="card m-4 p-2 shadow-lg"
+            style="width: 250px; min-height: 500px"
+          >
+            <div class="card-header text-center">
+              <div class="d-flex justify-content-between">
+                <p>Cardio</p>
+                <button class="btn btn-danger">
+                  <i class="fa-regular fa-heart"></i>
+                </button>
+              </div>
+              <p>6 weeks</p>
+            </div>
+            <img
+              class="card-img-top"
+              src="./images/choose1.jpg"
+              alt="Card image"
+              style="height: 250px"
+            />
+            <div class="card-body text-center">
+              <p class="card-title">Improve Flexibility</p>
+              <p class="text-danger">Trainer: Thompson</p>
+              <p class="text-danger">Rupees:2500/Month</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="container-fluid d-flex flex-column justify-content-center mb-4 align-items-center me-4 home-subscription"
+      >
+        <h2>Subscription</h2>
+        <div
+          class="container d-flex flex-wrap justify-content-between align-items-center"
+        >
+          <div
+            class="card m-4 p-2 shadow-lg"
+            style="width: 300px; height: 500px"
+          >
+            <div class="card-header">
+              <div
+                class="d-flex justify-content-between flex-column align-items-center"
+              >
+                <p>Basic Plan</p>
+                <p>$7/Month</p>
+                <button class="btn bg-dark text-light">No Free trail</button>
+              </div>
+            </div>
+
+            <div class="card-body text-center align-items-center">
+              <p class="d-flex align-items-center">
+                <span class="btn btn-success rounded-pill me-2 icon-pill"
+                  ><i class="fa-solid fa-check"></i></span
+                >Limited Access Only
+              </p>
+              <p class="d-flex align-items-center">
+                <span class="btn btn-danger rounded-pill me-2 icon-pill"
+                  ><i class="fa-solid fa-xmark"></i></span
+                >Group Challenges
+              </p>
+              <p class="d-flex align-items-center">
+                <span class="btn btn-danger rounded-pill me-2 icon-pill"
+                  ><i class="fa-solid fa-xmark"></i></span
+                >All Resources
+              </p>
+              <p class="d-flex align-items-center">
+                <span class="btn btn-danger rounded-pill me-2 icon-pill"
+                  ><i class="fa-solid fa-xmark"></i></span
+                >Nutrition Tracking
+              </p>
+              <p class="d-flex align-items-center">
+                <span class="btn btn-danger rounded-pill me-2 icon-pill"
+                  ><i class="fa-solid fa-xmark"></i></span
+                >Trainer Support
+              </p>
+            </div>
+            <div class="card-footer d-flex justify-content-between">
+              <button class="btn btn-danger">Subscribe Now</button>
+              <button class="btn bg-light text-dark border-dark">
+                View Detail
+              </button>
+            </div>
+          </div>
+          <div
+            class="card m-4 p-2 shadow-lg"
+            style="width: 300px; height: 500px"
+          >
+            <div class="card-header">
+              <div
+                class="d-flex justify-content-between flex-column align-items-center"
+              >
+                <p>Premium Plan</p>
+                <p>$39/Month</p>
+                <button class="btn btn-primary">14 Days Free Trial</button>
+              </div>
+            </div>
+
+            <div class="card-body text-center align-items-center">
+              <p class="d-flex align-items-center">
+                <span class="btn btn-success rounded-pill me-2 icon-pill"
+                  ><i class="fa-solid fa-check"></i></span
+                >Limited Access Only
+              </p>
+              <p class="d-flex align-items-center">
+                <span class="btn btn-danger rounded-pill me-2 icon-pill"
+                  ><i class="fa-solid fa-check"></i></span
+                >Group Challenges
+              </p>
+              <p class="d-flex align-items-center">
+                <span class="btn btn-danger rounded-pill me-2 icon-pill"
+                  ><i class="fa-solid fa-check"></i></span
+                >All Resources
+              </p>
+              <p class="d-flex align-items-center">
+                <span class="btn btn-danger rounded-pill me-2 icon-pill"
+                  ><i class="fa-solid fa-check"></i></span
+                >Nutrition Tracking
+              </p>
+              <p class="d-flex align-items-center">
+                <span class="btn btn-danger rounded-pill me-2 icon-pill"
+                  ><i class="fa-solid fa-check"></i></span
+                >Trainer Support
+              </p>
+            </div>
+            <div class="card-footer d-flex justify-content-between">
+              <button class="btn btn-danger">Subscribe Now</button>
+              <button class="btn bg-light text-dark border-dark">
+                View Detail
+              </button>
+            </div>
+          </div>
+          <div
+            class="card m-4 p-2 shadow-lg"
+            style="width: 300px; height: 500px"
+          >
+            <div class="card-header">
+              <div
+                class="d-flex justify-content-between flex-column align-items-center"
+              >
+                <p>Standard Plan</p>
+                <p>$19/Month</p>
+                <button class="btn bg-dark text-light">
+                  7 Days Free trail
+                </button>
+              </div>
+            </div>
+
+            <div class="card-body text-center align-items-center">
+              <p class="d-flex align-items-center">
+                <span class="btn btn-success rounded-pill me-2 icon-pill"
+                  ><i class="fa-solid fa-check"></i></span
+                >Limited Access Only
+              </p>
+              <p class="d-flex align-items-center">
+                <span class="btn btn-success rounded-pill me-2 icon-pill"
+                  ><i class="fa-solid fa-check"></i></span
+                >Group Challenges
+              </p>
+              <p class="d-flex align-items-center">
+                <span class="btn btn-danger rounded-pill me-2 icon-pill"
+                  ><i class="fa-solid fa-xmark"></i></span
+                >All Resources
+              </p>
+              <p class="d-flex align-items-center">
+                <span class="btn btn-danger rounded-pill me-2 icon-pill"
+                  ><i class="fa-solid fa-xmark"></i></span
+                >Nutrition Tracking
+              </p>
+              <p class="d-flex align-items-center">
+                <span class="btn btn-danger rounded-pill me-2 icon-pill"
+                  ><i class="fa-solid fa-xmark"></i></span
+                >Trainer Support
+              </p>
+            </div>
+            <div class="card-footer d-flex justify-content-between">
+              <button class="btn btn-danger">Subscribe Now</button>
+              <button class="btn bg-light text-dark border-dark">
+                View Detail
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="container-fluid d-flex flex-column justify-content-center mb-4 align-items-center me-4 home-programs"
+      >
+        <h2>Our Trainers</h2>
+        <div
+          class="container d-flex flex-wrap justify-content-between align-items-center"
+        >
+          <div
+            class="card m-4 p-2 shadow-lg text-center"
+            style="width: 320px; height: 500px"
+          >
+            <img
+              class="card-img-top"
+              src="./images/trainer1.jpg"
+              alt="Card image"
+              style="height: 60%"
+            />
+            <div class="card-body text-center">
+              <p class="card-title text-danger h4">Emma Thompson</p>
+              <p class="text-danger">Speciality:Nutrition & Weight Loss</p>
+              <p class="text-danger">Certification: ACE Certified Specialist</p>
+              <p class="text-danger">
+                Experience: 7 years in Nutrition + Training
+              </p>
+            </div>
+          </div>
+          <div
+            class="card m-4 p-2 shadow-lg text-center"
+            style="width: 320px; height: 500px"
+          >
+            <img
+              class="card-img-top"
+              src="./images/trainer2.jpg"
+              alt="Card image"
+              style="height: 60%"
+            />
+            <div class="card-body text-center">
+              <p class="card-title text-danger h4">John Carter</p>
+              <p class="text-danger">Speciality:Yoga & Mindfulness</p>
+              <p class="text-danger">Certification: Yoga Alliance RYT:100</p>
+              <p class="text-danger">
+                Experience: 6 years in Holistic Wellness
+              </p>
+            </div>
+          </div>
+          <div
+            class="card m-4 p-2 shadow-lg text-center"
+            style="width: 320px; height: 500px"
+          >
+            <img
+              class="card-img-top"
+              src="./images/trainer3.jpg"
+              alt="Card image"
+              style="height: 60%"
+            />
+            <div class="card-body text-center">
+              <p class="card-title text-danger h4">Sophiya Mart</p>
+              <p class="text-danger">Speciality:Nutrition & Weight Loss</p>
+              <p class="text-danger">Certification: ACE Certified Specialist</p>
+              <p class="text-danger">
+                Experience: 7 years in Nutrition + Training
+              </p>
+            </div>
+          </div>
+          <div
+            class="card m-4 p-2 shadow-lg text-center"
+            style="width: 320px; height: 500px"
+          >
+            <img
+              class="card-img-top"
+              src="./images/trainer4.jpg"
+              alt="Card image"
+              style="height: 60%"
+            />
+            <div class="card-body text-center">
+              <p class="card-title text-danger h4">David Thompson</p>
+              <p class="text-danger">Speciality:HIIT & Cross Fit</p>
+              <p class="text-danger">Certification: Cross Fit Level 2 Coach</p>
+              <p class="text-danger">
+                Experience: 10 years in Functional Fitness
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container my-5">
+        <h2 class="text-center mb-4">Frequently Asked Questions (FAQ)</h2>
+
+        <div class="accordion" id="faqAccordion">
+          <!-- FAQ 1 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#faq1"
+              >
+                1.Do I need to be fit before Joining?
+              </button>
+            </h2>
+            <div
+              id="faq1"
+              class="accordion-collapse collapse show"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body">
+                Not at all! Our programs are designed for all levels — from
+                beginners to advanced athletes. Trainers adjust workouts based
+                on your ability.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#faq2"
+              >
+                2. What types of classes do you offer?
+              </button>
+            </h2>
+            <div
+              id="faq2"
+              class="accordion-collapse collapse"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body">
+                We offer a wide range: HIIT, Strength Training, Yoga, Pilates,
+                CrossFit, Spin, Zumba, Boxing, and more.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#faq3"
+              >
+                3. Can I try a class before committing?
+              </button>
+            </h2>
+            <div
+              id="faq3"
+              class="accordion-collapse collapse"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body">
+                Yes! We offer a free trial class so you can experience our
+                workouts before signing up.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#faq4"
+              >
+                4. What equipment do I need for online classes?
+              </button>
+            </h2>
+            <div
+              id="faq4"
+              class="accordion-collapse collapse"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body">
+                Most classes require just a mat and comfortable workout gear.
+                Some strength classes may recommend dumbbells or resistance
+                bands.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="bg-light text-dark pt-5">
+      <div class="container">
+        <div class="row text-center text-md-start gy-4">
+          <div class="col-6 col-md-2">
+            <img
+              src="./images/logo.jpg"
+              alt="Logo"
+              class="img-fluid mb-2 rounded-pill"
+              width="120"
+            />
+            <p class="small text-center">Fit & Fab</p>
+          </div>
+
+          <div class="col-6 col-md-2">
+            <h6 class="fw-bold">About Us</h6>
+            <ul class="list-unstyled">
+              <li>Who We Are</li>
+              <li>Our mission</li>
+              <li>How It Works</li>
+              <li>Success</li>
+              <li>Courses</li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-md-2">
+            <h6 class="fw-bold">Quick Links</h6>
+            <ul class="list-unstyled">
+              <li>Browse</li>
+              <li>Packages</li>
+              <li>Categories</li>
+              <li>Support</li>
+              <li>Blog</li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-md-2">
+            <h6 class="fw-bold">Feature</h6>
+            <ul class="list-unstyled">
+              <li>HIIT</li>
+              <li>Strength Yoga</li>
+              <li>Cardio</li>
+              <li>Cycling</li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-md-2">
+            <h6 class="fw-bold">Contact & Social</h6>
+            <p class="small mb-1">123 saik street, Chennai, TN</p>
+            <p class="small mb-1">+91 98765 43210</p>
+            <p class="small">Fit&fabsupport@email.com</p>
+          </div>
+
+          <div class="col-6 col-md-2 text-center">
+            <img
+              src="./images/footer.jpg"
+              alt="Footer Image"
+              class="img-fluid rounded-pill"
+            />
+          </div>
+        </div>
+
+        <hr class="border-secondary my-4" />
+
+        <div class="row align-items-center pb-3">
+          <div class="col-md-6 text-center text-md-start">
+            <p class="mb-0 small">© 2025 Fit & Fab. All rights reserved.</p>
+            <p>Terms & Conditions | Privacy policy</p>
+          </div>
+
+          <div class="col-md-6 text-center text-md-end fs-8">
+            <h5>Follow Us On:</h5>
+            <i class="fa-brands fa-facebook me-4"></i>
+            <i class="fa-brands fa-instagram me-4"></i>
+            <i class="fa-brands fa-linkedin me-4"></i>
+            <i class="fa-brands fa-x-twitter me-4"></i>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"
+    ></script>
+    <script src="./script.js"></script>
+  </body>
+</html>

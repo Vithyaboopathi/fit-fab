@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fit & Fab</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-sm bg-light navbar-light w-100">
+        <div
+          class="container-fluid d-flex justify-content-between align-items-center"
+        >
+          <!-- Logo -->
+          <a class="navbar-brand" href="#">
+            <img
+              src="./images/logo.jpg"
+              alt="Logo"
+              width="40"
+              class="rounded-pill"
+            />
+          </a>
+
+          <!-- Toggler -->
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#collapsibleNavbar"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <!-- Collapsible Content -->
+          <div
+            class="collapse navbar-collapse justify-content-between w-100"
+            id="collapsibleNavbar"
+          >
+            <!-- Nav Links -->
+            <ul class="navbar-nav mx-auto gap-3">
+              <li class="nav-item">
+                <a class="nav-link" href="./index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./programs.html">Programs</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./tracking.html">Tracking</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./subscriptions.html"
+                  >Subscriptions</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./blogs.html">Blogs</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./contact.html">Contact Us</a>
+              </li>
+            </ul>
+
+            <!-- Search -->
+            <form class="d-flex me-4 align-items-center search-box">
+              <input
+                class="form-control me-2"
+                type="search"
+                placeholder="Search"
+              />
+              <button class="btn btn-primary" id="searchBtn" type="button">
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+            </form>
+
+            <!-- Icons -->
+            <div class="d-flex gap-3 header-icons">
+              <a href="./profile.html"><i class="fa-solid fa-user"></i> </a>
+              <a href="./wishlist.html"> <i class="fa-solid fa-heart"></i></a>
+              <a href="./notification.html">
+                <i class="fa-solid fa-bell"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <div class="container-fluid">
+        <div class="row">
+          <!-- ASIDE -->
+          <div class="col-md-3 p-0 vh-200 position-relative">
+            <!-- FILTER BUTTON (ALL SCREENS) -->
+            <button
+              class="btn btn-outline-dark m-3 position-absolute top-0 start-0 z-3"
+              data-bs-toggle="collapse"
+              data-bs-target="#filterAside"
+              aria-expanded="false"
+            >
+              Filter Categories
+            </button>
+
+            <!-- IMAGE CONTAINER (DEFAULT VIEW) -->
+            <div class="aside-image h-100">
+              <img
+                src="./images/home-hero.jpg"
+                alt="Filter Image"
+                class="w-100 h-100 object-fit-cover"
+              />
+            </div>
+
+            <!-- FILTER ASIDE (REPLACES IMAGE) -->
+            <div
+              id="filterAside"
+              class="collapse h-100 overflow-auto bg-white p-0 position-absolute top-0 start-0 w-100"
+            >
+              <div class="h-100 prog-bg">
+                <!-- 🔽 YOUR CONTENT BELOW (UNCHANGED) -->
+                <div class="p-4 flex-grow-1 overflow-auto">
+                  <h5 class="mb-3">Types Of Program</h5>
+
+                  <div class="form-check mb-2">
+                    <input
+                      class="form-check-input"
+                      type="checkbox"
+                      id="prog1"
+                    />
+                    <label class="form-check-label" for="prog1"
+                      >Weight Loss</label
+                    >
+                  </div>
+
+                  <div class="form-check mb-2">
+                    <input
+                      class="form-check-input"
+                      type="checkbox"
+                      id="prog2"
+                    />
+                    <label class="form-check-label" for="prog2"
+                      >Muscle Gain</label
+                    >
+                  </div>
+
+                  <div class="form-check mb-2">
+                    <input
+                      class="form-check-input"
+                      type="checkbox"
+                      id="prog3"
+                    />
+                    <label class="form-check-label" for="prog3">
+                      Flexibility Mindfulness
+                    </label>
+                  </div>
+
+                  <div class="form-check mb-2">
+                    <input
+                      class="form-check-input"
+                      type="checkbox"
+                      id="prog4"
+                    />
+                    <label class="form-check-label" for="prog4"
+                      >Endurance</label
+                    >
+                  </div>
+
+                  <div class="form-check mb-2">
+                    <input
+                      class="form-check-input"
+                      type="checkbox"
+                      id="prog5"
+                    />
+                    <label class="form-check-label" for="prog5">
+                      General Fitness
+                    </label>
+                  </div>
+
+                  <div class="form-check mb-4">
+                    <input
+                      class="form-check-input"
+                      type="checkbox"
+                      id="prog6"
+                    />
+                    <label class="form-check-label" for="prog6">
+                      Strength Training
+                    </label>
+                  </div>
+                  <div class="p-4 flex-grow-1 overflow-auto">
+                    <h5 class="mb-3">Program Type</h5>
+
+                    <div class="form-check mb-2">
+                      <input
+                        class="form-check-input rounded"
+                        type="checkbox"
+                        id="cat1"
+                      />
+                      <label class="form-check-label" for="cat1"
+                        >Daily WorkOuts</label
+                      >
+                    </div>
+
+                    <div class="form-check mb-2">
+                      <input
+                        class="form-check-input"
+                        type="checkbox"
+                        id="cat2"
+                      />
+                      <label class="form-check-label" for="cat2"
+                        >Personal Trainings</label
+                      >
+                    </div>
+
+                    <div class="form-check mb-2">
+                      <input
+                        class="form-check-input"
+                        type="checkbox"
+                        id="cat3"
+                      />
+                      <label class="form-check-label" for="cat3"
+                        >Corporate Wellness</label
+                      >
+                    </div>
+
+                    <div class="form-check mb-2">
+                      <input
+                        class="form-check-input"
+                        type="checkbox"
+                        id="cat4"
+                      />
+                      <label class="form-check-label" for="cat4"
+                        >Video Based Session</label
+                      >
+                    </div>
+                    <div class="form-check mb-2">
+                      <input
+                        class="form-check-input"
+                        type="checkbox"
+                        id="cat5"
+                      />
+                      <label class="form-check-label" for="cat5"
+                        >Home Workouts</label
+                      >
+                    </div>
+                  </div>
+                  <div class="p-4 flex-grow-1 overflow-auto">
+                    <h5 class="mb-3">Duration</h5>
+
+                    <div class="form-check mb-2">
+                      <input
+                        class="form-check-input rounded"
+                        type="checkbox"
+                        id="dur1"
+                      />
+                      <label class="form-check-label" for="dur1">7 Days</label>
+                    </div>
+
+                    <div class="form-check mb-2">
+                      <input
+                        class="form-check-input"
+                        type="checkbox"
+                        id="dur2"
+                      />
+                      <label class="form-check-label" for="dur2">14 Days</label>
+                    </div>
+
+                    <div class="form-check mb-2">
+                      <input
+                        class="form-check-input rounded"
+                        type="checkbox"
+                        id="dur3"
+                      />
+                      <label class="form-check-label" for="dur3">
+                        30 Days</label
+                      >
+                    </div>
+
+                    <div class="form-check mb-2">
+                      <input
+                        class="form-check-input"
+                        type="checkbox"
+                        id="dur4"
+                      />
+                      <label class="form-check-label" for="dur4">3 Month</label>
+                    </div>
+
+                    <div class="form-check mb-2">
+                      <input
+                        class="form-check-input"
+                        type="checkbox"
+                        id="dur5"
+                      />
+                      <label class="form-check-label" for="dur5"
+                        >On Going</label
+                      >
+                    </div>
+                  </div>
+                  <div class="p-4 flex-grow-1 overflow-auto">
+                    <h5 class="mb-3">Subscription Type</h5>
+
+                    <div class="form-check mb-2">
+                      <input
+                        class="form-check-input"
+                        type="checkbox"
+                        id="sub1"
+                      />
+                      <label class="form-check-label" for="sub1"
+                        >Basic Plan</label
+                      >
+                    </div>
+
+                    <div class="form-check mb-2">
+                      <input
+                        class="form-check-input"
+                        type="checkbox"
+                        id="sub2"
+                      />
+                      <label class="form-check-label" for="sub2"
+                        >Premium Plan</label
+                      >
+                    </div>
+
+                    <div class="form-check mb-2">
+                      <input
+                        class="form-check-input"
+                        type="checkbox"
+                        id="sub3"
+                      />
+                      <label class="form-check-label" for="sub3"
+                        >Standard Plan</label
+                      >
+                    </div>
+                  </div>
+                  <div class="p-4 flex-grow-1 overflow-auto">
+                    <h5 class="mb-3">Ratings</h5>
+
+                    <div class="form-check mb-2">
+                      <input
+                        class="form-check-input"
+                        type="checkbox"
+                        id="rat1"
+                      />
+                      <label class="form-check-label" for="rat1">
+                        5 Stars</label
+                      >
+                    </div>
+
+                    <div class="form-check mb-2">
+                      <input
+                        class="form-check-input"
+                        type="checkbox"
+                        id="rat2"
+                      />
+                      <label class="form-check-label" for="rat2">
+                        4 Star and Above</label
+                      >
+                    </div>
+                  </div>
+                </div>
+
+                <button
+                  class="btn bg-light text-dark border d-flex align-items-center"
+                >
+                  Submit
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- MAIN CONTENT -->
+          <div class="col-md-9">
+            <div
+              class="container-fluid d-flex flex-column justify-content-center mb-4 align-items-center me-4 home-programs"
+            >
+              <h2>Our Trainers</h2>
+              <div class="container d-flex flex-wrap align-items-center">
+                <div
+                  class="card m-4 p-2 shadow-lg text-center position-relative"
+                  style="width: 280px; height: 450px"
+                >
+                  <button class="btn btn-danger position-absolute program-like">
+                    <i class="fa-regular fa-heart"></i>
+                  </button>
+                  <img
+                    class="card-img-top"
+                    src="./images/prog1.jpg"
+                    alt="Card image"
+                    style="height: 45%"
+                  />
+                  <div class="card-body text-center">
+                    <p class="card-title text-danger h4">HIIT Fitness</p>
+                    <p class="h6">6 Weeks</p>
+                    <p class="h6">Daily 1 hour session</p>
+                    <p class="text-danger">Trainer:Thompson</p>
+                    <p class="text-danger">Rupees: 2500/month</p>
+                    <button class="btn bg-dark text-light">Subscribe</button>
+                  </div>
+                </div>
+                <div
+                  class="card m-4 p-2 shadow-lg text-center position-relative"
+                  style="width: 280px; height: 450px"
+                >
+                  <button class="btn btn-danger position-absolute program-like">
+                    <i class="fa-regular fa-heart"></i>
+                  </button>
+                  <img
+                    class="card-img-top"
+                    src="./images/prog2.jpg"
+                    alt="Card image"
+                    style="height: 45%"
+                  />
+                  <div class="card-body text-center">
+                    <p class="card-title text-danger h4">HIIT Fitness</p>
+                    <p class="h6">6 Weeks</p>
+                    <p class="h6">Daily 1 hour session</p>
+                    <p class="text-danger">Trainer:Thompson</p>
+                    <p class="text-danger">Rupees: 2500/month</p>
+                    <button class="btn bg-dark text-light">Subscribe</button>
+                  </div>
+                </div>
+                <div
+                  class="card m-4 p-2 shadow-lg text-center position-relative"
+                  style="width: 280px; height: 450px"
+                >
+                  <button class="btn btn-danger position-absolute program-like">
+                    <i class="fa-regular fa-heart"></i>
+                  </button>
+                  <img
+                    class="card-img-top"
+                    src="./images/prog3.jpg"
+                    alt="Card image"
+                    style="height: 45%"
+                  />
+                  <div class="card-body text-center">
+                    <p class="card-title text-danger h4">HIIT Fitness</p>
+                    <p class="h6">6 Weeks</p>
+                    <p class="h6">Daily 1 hour session</p>
+                    <p class="text-danger">Trainer:Thompson</p>
+                    <p class="text-danger">Rupees: 2500/month</p>
+                    <button class="btn bg-dark text-light">Subscribe</button>
+                  </div>
+                </div>
+                <div
+                  class="card m-4 p-2 shadow-lg text-center position-relative"
+                  style="width: 280px; height: 450px"
+                >
+                  <button class="btn btn-danger position-absolute program-like">
+                    <i class="fa-regular fa-heart"></i>
+                  </button>
+                  <img
+                    class="card-img-top"
+                    src="./images/prog4.jpg"
+                    alt="Card image"
+                    style="height: 45%"
+                  />
+                  <div class="card-body text-center">
+                    <p class="card-title text-danger h4">HIIT Fitness</p>
+                    <p class="h6">6 Weeks</p>
+                    <p class="h6">Daily 1 hour session</p>
+                    <p class="text-danger">Trainer:Thompson</p>
+                    <p class="text-danger">Rupees: 2500/month</p>
+                    <button class="btn bg-dark text-light">Subscribe</button>
+                  </div>
+                </div>
+                <div
+                  class="card m-4 p-2 shadow-lg text-center position-relative"
+                  style="width: 280px; height: 450px"
+                >
+                  <button class="btn btn-danger position-absolute program-like">
+                    <i class="fa-regular fa-heart"></i>
+                  </button>
+                  <img
+                    class="card-img-top"
+                    src="./images/prog5.jpg"
+                    alt="Card image"
+                    style="height: 45%"
+                  />
+                  <div class="card-body text-center">
+                    <p class="card-title text-danger h4">HIIT Fitness</p>
+                    <p class="h6">6 Weeks</p>
+                    <p class="h6">Daily 1 hour session</p>
+                    <p class="text-danger">Trainer:Thompson</p>
+                    <p class="text-danger">Rupees: 2500/month</p>
+                    <button class="btn bg-dark text-light">Subscribe</button>
+                  </div>
+                </div>
+                <div
+                  class="card m-4 p-2 shadow-lg text-center position-relative"
+                  style="width: 280px; height: 450px"
+                >
+                  <button class="btn btn-danger position-absolute program-like">
+                    <i class="fa-regular fa-heart"></i>
+                  </button>
+                  <img
+                    class="card-img-top"
+                    src="./images/prog6.jpg"
+                    alt="Card image"
+                    style="height: 45%"
+                  />
+                  <div class="card-body text-center">
+                    <p class="card-title text-danger h4">HIIT Fitness</p>
+                    <p class="h6">6 Weeks</p>
+                    <p class="h6">Daily 1 hour session</p>
+                    <p class="text-danger">Trainer:Thompson</p>
+                    <p class="text-danger">Rupees: 2500/month</p>
+                    <button class="btn bg-dark text-light">Subscribe</button>
+                  </div>
+                </div>
+                <div
+                  class="card m-4 p-2 shadow-lg text-center position-relative"
+                  style="width: 280px; height: 450px"
+                >
+                  <button class="btn btn-danger position-absolute program-like">
+                    <i class="fa-regular fa-heart"></i>
+                  </button>
+                  <img
+                    class="card-img-top"
+                    src="./images/prog7.jpg"
+                    alt="Card image"
+                    style="height: 45%"
+                  />
+                  <div class="card-body text-center">
+                    <p class="card-title text-danger h4">HIIT Fitness</p>
+                    <p class="h6">6 Weeks</p>
+                    <p class="h6">Daily 1 hour session</p>
+                    <p class="text-danger">Trainer:Thompson</p>
+                    <p class="text-danger">Rupees: 2500/month</p>
+                    <button class="btn bg-dark text-light">Subscribe</button>
+                  </div>
+                </div>
+                <div
+                  class="card m-4 p-2 shadow-lg text-center position-relative"
+                  style="width: 280px; height: 450px"
+                >
+                  <button class="btn btn-danger position-absolute program-like">
+                    <i class="fa-regular fa-heart"></i>
+                  </button>
+                  <img
+                    class="card-img-top"
+                    src="./images/prog8.jpg"
+                    alt="Card image"
+                    style="height: 45%"
+                  />
+                  <div class="card-body text-center">
+                    <p class="card-title text-danger h4">HIIT Fitness</p>
+                    <p class="h6">6 Weeks</p>
+                    <p class="h6">Daily 1 hour session</p>
+                    <p class="text-danger">Trainer:Thompson</p>
+                    <p class="text-danger">Rupees: 2500/month</p>
+                    <button class="btn bg-dark text-light">Subscribe</button>
+                  </div>
+                </div>
+                <div
+                  class="card m-4 p-2 shadow-lg text-center position-relative"
+                  style="width: 280px; height: 450px"
+                >
+                  <button class="btn btn-danger position-absolute program-like">
+                    <i class="fa-regular fa-heart"></i>
+                  </button>
+                  <img
+                    class="card-img-top"
+                    src="./images/prog9.jpg"
+                    alt="Card image"
+                    style="height: 45%"
+                  />
+                  <div class="card-body text-center">
+                    <p class="card-title text-danger h4">HIIT Fitness</p>
+                    <p class="h6">6 Weeks</p>
+                    <p class="h6">Daily 1 hour session</p>
+                    <p class="text-danger">Trainer:Thompson</p>
+                    <p class="text-danger">Rupees: 2500/month</p>
+                    <button class="btn bg-dark text-light">Subscribe</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- your cards / products / programs -->
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="bg-light text-dark pt-5">
+      <div class="container">
+        <div class="row text-center text-md-start gy-4">
+          <div class="col-6 col-md-2">
+            <img
+              src="./images/logo.jpg"
+              alt="Logo"
+              class="img-fluid mb-2 rounded-pill"
+              width="120"
+            />
+            <p class="small text-center">Fit & Fab</p>
+          </div>
+
+          <div class="col-6 col-md-2">
+            <h6 class="fw-bold">About Us</h6>
+            <ul class="list-unstyled">
+              <li>Who We Are</li>
+              <li>Our mission</li>
+              <li>How It Works</li>
+              <li>Success</li>
+              <li>Courses</li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-md-2">
+            <h6 class="fw-bold">Quick Links</h6>
+            <ul class="list-unstyled">
+              <li>Browse</li>
+              <li>Packages</li>
+              <li>Categories</li>
+              <li>Support</li>
+              <li>Blog</li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-md-2">
+            <h6 class="fw-bold">Feature</h6>
+            <ul class="list-unstyled">
+              <li>HIIT</li>
+              <li>Strength Yoga</li>
+              <li>Cardio</li>
+              <li>Cycling</li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-md-2">
+            <h6 class="fw-bold">Contact & Social</h6>
+            <p class="small mb-1">123 saik street, Chennai, TN</p>
+            <p class="small mb-1">+91 98765 43210</p>
+            <p class="small">Fit&fabsupport@email.com</p>
+          </div>
+
+          <div class="col-6 col-md-2 text-center">
+            <img
+              src="./images/footer.jpg"
+              alt="Footer Image"
+              class="img-fluid rounded-pill"
+            />
+          </div>
+        </div>
+
+        <hr class="border-secondary my-4" />
+
+        <div class="row align-items-center pb-3">
+          <div class="col-md-6 text-center text-md-start">
+            <p class="mb-0 small">© 2025 Fit & Fab. All rights reserved.</p>
+            <p>Terms & Conditions | Privacy policy</p>
+          </div>
+
+          <div class="col-md-6 text-center text-md-end fs-8">
+            <h5>Follow Us On:</h5>
+            <i class="fa-brands fa-facebook me-4"></i>
+            <i class="fa-brands fa-instagram me-4"></i>
+            <i class="fa-brands fa-linkedin me-4"></i>
+            <i class="fa-brands fa-x-twitter me-4"></i>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"
+    ></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
